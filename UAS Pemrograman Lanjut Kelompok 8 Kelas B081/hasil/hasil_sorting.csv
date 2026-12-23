@@ -1,0 +1,7 @@
+Skenario,Algoritma,Waktu (detik),Perbandingan,Pemindahan,Memori puncak (KB),Hasil benar
+Data mentah -> Ascending,Merge Sort,2.837,1602062,1739200,3247.4,True
+Data mentah -> Ascending,Quick Sort,2.9937,2004956,1119673,815.9,True
+Data mentah -> Ascending,Heap Sort,4.9957,3148594,1641876,812.2,True
+Data mentah -> Descending,Merge Sort,2.499,1602170,1739200,3247.4,True
+Data mentah -> Descending,Quick Sort,3.2853,2070491,1176644,815.8,True
+Data mentah -> Descending,Heap Sort,4.0485,3148481,1641686,812.2,True

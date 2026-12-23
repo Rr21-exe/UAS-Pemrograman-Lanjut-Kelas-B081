@@ -1,0 +1,10 @@
+Algoritma,Skenario,Kunci uji,Probe,Waktu/pencarian (µs),Semua kunci ditemukan
+Fibonacci Search,Best,57887,1.0,5.662,True
+Fibonacci Search,Average,semua kunci,16.405,18.358,True
+Fibonacci Search,Worst,57886,23.0,20.338,True
+Hash Search,Best,1,1.0,2.619,True
+Hash Search,Average,semua kunci,1.0,4.091,True
+Hash Search,Worst,1,1.0,3.006,True
+B-Tree Search,Best,40942,1.0,2.578,True
+B-Tree Search,Average,semua kunci,51.204,28.461,True
+B-Tree Search,Worst,129880,116.0,46.685,True
